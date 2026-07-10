@@ -29,8 +29,8 @@ A modern web application front-end built with React and Next.js, integrating AI-
 
 ### Installation
 ```bash
-git clone https://github.com/lusine-tech/capstone-project.git
-cd capstone-project
+git clone https://github.com/lusine-tech/environment.git
+cd environment
 npm install
 ```
 
